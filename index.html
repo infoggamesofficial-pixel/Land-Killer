@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#8cc9e8" />
+    <meta name="description" content="Skybreak — a peaceful low-poly island flight adventure." />
+    <title>SKYBREAK — Island Flight</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+      <div id="vignette"></div>
+      <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>SKYBREAK</span></div><div class="top-actions"><span class="mode-tag">FREE FLIGHT</span><button id="pauseBtn" class="icon-btn" aria-label="Pause">Ⅱ</button></div></header>
+      <section id="startScreen" class="screen"><div class="start-card"><div class="eyebrow">A LITTLE ESCAPE ABOVE THE CLOUDS</div><h1>Find your<br><em>own horizon.</em></h1><p>Take the controls, explore a quiet island world, and let loose on the targets scattered below.</p><button id="startBtn" class="primary-btn">TAKE FLIGHT <span>↗</span></button><div class="start-foot"><span>✦ &nbsp; SINGLE PLAYER</span><span>NO RUSH. JUST FLY.</span></div></div><div class="start-hint">BEST EXPERIENCED WITH HEADPHONES</div></section>
+      <section id="pauseScreen" class="screen hidden"><div class="pause-card"><div class="eyebrow">FLIGHT PAUSED</div><h2>Take a breath.</h2><p>Your island isn't going anywhere.</p><button id="resumeBtn" class="primary-btn">RESUME FLIGHT <span>↗</span></button><button id="restartBtn" class="text-btn">RESTART FLIGHT</button></div></section>
+      <div id="hud" class="hud hidden"><div class="hud-left"><div class="stat-card"><span class="stat-label">ALTITUDE</span><strong id="altitude">420 <small>m</small></strong></div><div class="stat-card"><span class="stat-label">AIRSPEED</span><strong id="speed">86 <small>km/h</small></strong></div></div><div class="mission"><span class="mission-dot"></span><div><b>ISLAND EXPLORER</b><span id="missionText">18 structures across the island — find them and take aim</span></div></div><div class="hud-right"><div class="target-count"><span class="stat-label">TARGETS HIT</span><strong id="score">00 <small>/ 18</small></strong></div><div class="compass"><span>N</span><div class="compass-line"></div><b id="heading">000°</b></div></div><div id="crosshair"><i></i><i></i><i></i><i></i><span></span></div><div class="controls-hint"><span>W / S <small>PITCH</small></span><span>A / D <small>BANK</small></span><span>SHIFT <small>BOOST</small></span><span>SPACE <small>FIRE</small></span><span>C <small>CAMERA</small></span></div><div id="toast" class="toast"></div></div>
+      <div id="touchControls" class="touch-controls hidden"><button data-key="a">◀</button><button data-key="d">▶</button><button data-key="w">▲</button><button data-key="s">▼</button><button data-key=" ">FIRE</button></div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
